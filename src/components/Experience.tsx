@@ -36,7 +36,7 @@ export function Experience() {
     {
       title: 'DevOps Intern (Unpaid)',
       company: 'Internship Studio',
-      period: 'APR 2025 - Present',
+      period: 'APR 2025 - JUN 2025',
       highlights: [
         'Gained hands-on experience in Linux administration, shell scripting, and version control with Git/GitHub, including branching and merge conflict resolution.',
         'Deployed Java applications on Apache Tomcat and automated CI/CD pipelines using Jenkins integrated with GitHub.',
