@@ -1,6 +1,6 @@
 export function AnimatedBackground() {
   return (
-    <div className="fixed inset-0 bg-[#1a1a1a] pointer-events-none">
+    <div className="fixed inset-0 pointer-events-none">
       {/* Moving Grid */}
       <div className="absolute inset-0 opacity-100">
         <div 

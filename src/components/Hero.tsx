@@ -68,7 +68,7 @@ export function Hero() {
           letterSpacing: '-0.02em',
         }}
       >
-        VISHNU SARAVANAN
+      
       </motion.h1>
 
       {/* Job Title */}
@@ -79,7 +79,7 @@ export function Hero() {
         className="text-2xl md:text-3xl font-light text-[#00d9ff] mb-12"
         style={{ letterSpacing: '0.02em' }}
       >
-        DevOps Engineer
+        Hi, I’m Vishnu Saravanan — a Cloud & DevOps Engineer automating infrastructure, containers, and CI/CD pipelines so applications ship faster and run reliably.
       </motion.p>
 
       {/* Contact Buttons */}
