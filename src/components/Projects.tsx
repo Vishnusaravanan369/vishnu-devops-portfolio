@@ -34,9 +34,21 @@ export function Projects() {
 
   const projects: Project[] = [
     {
+      title: 'Student Feedback Portal End-to-End CI/CD Pipeline',
+      description:
+        'Developed a Java-based Student Feedback Portal and implemented an end-to-end CI/CD pipeline using Jenkins to automate application build, testing, packaging, and deployment. (click)',
+      highlights: [
+        'Developed a Java-based Student Feedback Portal using Java Servlets and Maven.',
+        'Implemented a Jenkins CI/CD pipeline integrated with GitHub to automate source code checkout, build, unit testing and WAR packaging.',
+        'Configured automated deployment to Apache Tomcat and performed application health checks and deployment troubleshooting.',
+      ],
+      tech: ['Java', 'Java Servlets', 'Maven', 'Jenkins', 'GitHub', 'Apache Tomcat', 'Git'],
+      githubUrl: 'https://github.com/Vishnusaravanan369/java-web-cicd-pipeline',
+    },
+    {
       title: 'Kubernetes Cluster on AWS',
       description:
-        'Built a single-node Kubernetes cluster on AWS EC2 using kubeadm with containerd (systemd cgroups) and required Linux networking configurations.',
+        'Built a single-node Kubernetes cluster on AWS EC2 using kubeadm with containerd (systemd cgroups) and required Linux networking configurations.(click)',
       highlights: [
         'Installed and troubleshot Calico CNI, resolving Node NotReady and CrashLoopBackOff issues',
         'Diagnosed kube-apiserver (6443) connectivity issues and validated cluster health',
@@ -47,7 +59,7 @@ export function Projects() {
     {
       title: 'Cloud Deployment & DevOps Implementation',
       description:
-        'Deployed web apps on AWS EC2 using Docker, Nginx, and custom Docker Hub images.',
+        'Deployed web apps on AWS EC2 using Docker, Nginx, and custom Docker Hub images.(click)',
       highlights: [
         'Managed containers with Docker CLI, improving resource usage and consistency',
         'Fixed deployment issues like 403 errors, port conflicts, and Dockerfile errors',
@@ -58,7 +70,7 @@ export function Projects() {
     {
       title: 'Ansible-Based Multi-Node Setup on AWS',
       description:
-        'Set up Ubuntu 24.04 EC2 instances with users, passwordless sudo, SSH access, and secure networking.',
+        'Set up Ubuntu 24.04 EC2 instances with users, passwordless sudo, SSH access, and secure networking.(click)',
       highlights: [
         'Configured Ansible with node private IPs and SSH trust for smooth automation',
         'Verified connectivity by running remote tasks like package installs and file creation',
@@ -69,7 +81,7 @@ export function Projects() {
     {
       title: 'CI/CD Pipeline for Static Website Deployment',
       description:
-        'Built an automated CI/CD pipeline using Jenkins Freestyle job to deploy a static website on a Linux server with Nginx.',
+        'Built an automated CI/CD pipeline using Jenkins Freestyle job to deploy a static website on a Linux server with Nginx.(click)',
       highlights: [
         'Configured GitHub webhook integration for automatic build triggers on code push',
         'Set up Jenkins workspace to clone repository and copy files to Nginx web root',
