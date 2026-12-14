@@ -7,7 +7,7 @@ export function Footer() {
         {/* View Resume Button */}
         <div className="mb-8">
           <a
-            href="https://drive.google.com/file/d/1duBS1Q4VqKv0fTilEnrN-EQdbmiIPyv4/view?usp=sharing"
+            href="https://drive.google.com/file/d/1tPfBRBxPEbaAjr0ZWltDLMvpmO_q62sO/view"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-slate-900/50 backdrop-blur-xl border border-slate-700 hover:border-[#00ff88] hover:scale-105 hover:shadow-[0_10px_40px_rgba(0,255,136,0.3)] transition-all duration-300"
