@@ -8,10 +8,6 @@ interface ExperienceItem {
   period: string;
   highlights: string[];
   tech: string[];
-  tech1?: string[];
-  tech2?: string[];
-  tech3?: string[];
-  tech4?: string[];
 }
 
 export function Experience() {
@@ -46,11 +42,7 @@ export function Experience() {
          'Containerized applications using Docker and automated build-and-deploy workflows using GitHub and Jenkins CI/CD pipelines..',
          'Automated server configuration and routine Linux administration tasks using Ansible and Shell scripting, improving deployment reliability.',
        ],
-       tech: ['Cloud Infrastructure (AWS): EC2, VPC, Security Groups, IAM, S3, Route 53, Elastic IP'],
-       tech1:['Containers & Orchestration: Docker, Docker Compose, Kubernetes (if used in client setups)'],
-       tech2:['CI/CD & Version Control: Git, GitHub, Jenkins (or GitHub Actions)'],
-       tech3:['Configuration Management & Scripting: Ansible, Bash / Shell Scripting'],
-       tech4:['Operating Systems & Monitoring: Linux (Ubuntu, CentOS), AWS CloudWatch'],
+       tech: ['Cloud Infrastructure (AWS)' , 'Containers & Orchestration' , 'CI/CD & Version Control' , 'Configuration Management & Scripting' , 'Web Servers, Reverse Proxy & Security' , 'Operating Systems & Monitoring'],
      },
     {
       title: 'DevOps Intern',
