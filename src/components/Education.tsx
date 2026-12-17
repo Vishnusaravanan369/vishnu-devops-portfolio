@@ -41,7 +41,7 @@ export function Education() {
           initial={{ opacity: 0, y: 20 }}
           animate={isVisible ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 1, delay: 0 }}
-          className="p-8 rounded-2xl bg-slate-900/40 backdrop-blur-xl border border-slate-700 hover:border-[#3b82f6]/50 transition-all duration-500"
+          className="p-8 rounded-2xl bg-slate-900/40 backdrop-blur-xl border border-slate-700 hover:border-[#00ff88]/50 transition-all duration-500"
         >
           <div className="flex gap-4">
             <GraduationCap className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
@@ -53,7 +53,7 @@ export function Education() {
                   href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View AWS ECS Gateway Foundations certificate"
+                  aria-label="Bachelor of Engineering certificate"
                   title="View certificate"
                   className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300">
                   <ExternalLink className="w-5 h-5" />
@@ -82,7 +82,7 @@ export function Education() {
                   href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View AWS ECS Gateway Foundations certificate"
+                  aria-label="DevOps and SQL certificate"
                   title="View certificate"
                   className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300">
                   <ExternalLink className="w-5 h-5" />
