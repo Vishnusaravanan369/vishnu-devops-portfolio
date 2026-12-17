@@ -61,8 +61,8 @@ export function Education() {
               <p className="text-lg text-slate-300 mb-1">Computer Science and Engineering</p>
               <p className="text-sm text-slate-400 mb-2">Annamalai University, Chidambaram</p>
               <p className="text-sm text-slate-400 mb-4">2020 - 2024</p>
-              <div className="inline-block px-3 py-1 rounded-full bg-[#3b82f6]/10 border border-[#3b82f6]/30">
-                <span className="text-sm font-mono text-[#3b82f6]">CGPA: 8.19</span>
+              <div className="inline-block px-3 py-1 rounded-full bg-[#00ff88]/10 border border-[#00ff88]/30">
+                <span className="text-sm font-mono text-[#00ff88]">CGPA: 8.19</span>
               </div>
             </div>
           </div>
