@@ -46,7 +46,7 @@ export function Education() {
           <div className="flex gap-4">
             <GraduationCap className="w-6 h-6 text-[#3b82f6] flex-shrink-0 mt-1" />
             <div>
-              <h3 className="text-2xl font-semibold text-[#3b82f6] mb-2">
+              <h3 className="text-2xl font-semibold text-[#00ff88] mb-2">
                 Bachelor of Engineering
               </h3>
               <p className="text-lg text-slate-300 mb-1">Computer Science and Engineering</p>
