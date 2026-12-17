@@ -46,23 +46,26 @@ export function Education() {
           <div className="flex gap-4">
             <GraduationCap className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
             <div>
-              <h3 className="text-2xl font-semibold text-[#00ff88] mb-2">
-                Bachelor of Engineering
-              </h3>
+              <div className="flex items-start justify-between gap-3 mb-2">
+                <h3 className="text-2xl font-semibold text-[#00ff88]">
+                  Bachelor of Engineering
+                </h3>
                 <a
                   href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Bachelor of Engineering certificate"
+                  aria-label="View Bachelor of Engineering certificate"
                   title="View certificate"
-                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300">
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
+                >
                   <ExternalLink className="w-5 h-5" />
                 </a>
+              </div>
               <p className="text-lg text-slate-300 mb-1">Computer Science and Engineering</p>
               <p className="text-sm text-slate-400 mb-2">Annamalai University, Chidambaram</p>
               <p className="text-sm text-slate-400 mb-4">2020 - 2024</p>
-              <div className="inline-block px-3 py-1 rounded-full bg-[#00ff88]/10 border border-[#00ff88]/30">
-                <span className="text-sm font-mono text-[#00ff88]">CGPA: 8.19</span>
+              <div className="inline-block px-3 py-1 rounded-full bg-[#00ff88]/10 border border-[#0000FF]/30">
+                <span className="text-sm font-mono text-[#0000FF]">CGPA: 8.19</span>
               </div>
             </div>
           </div>
@@ -77,16 +80,19 @@ export function Education() {
           <div className="flex gap-4">
             <Award className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
             <div>
-              <h3 className="text-2xl font-semibold text-[#00ff88] mb-2">DevOps and SQL</h3>
+              <div className="flex items-start justify-between gap-3 mb-2">
+                <h3 className="text-2xl font-semibold text-[#00ff88]">DevOps and SQL</h3>
                 <a
                   href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="DevOps and SQL certificate"
+                  aria-label="View DevOps and SQL certificate"
                   title="View certificate"
-                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300">
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
+                >
                   <ExternalLink className="w-5 h-5" />
                 </a>
+              </div>
               <p className="text-lg text-slate-300 mb-1">QSpiders, Bengaluru</p>
               <p className="text-sm text-slate-400 mb-4">AUG 2024 - MAR 2025</p>
               <div className="space-y-2">
