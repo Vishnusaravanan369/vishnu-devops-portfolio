@@ -135,7 +135,6 @@ function ProjectCard({ project, index, isVisible, isExpanded, onToggle }: Projec
       initial={{ opacity: 0, y: 20 }}
       animate={isVisible ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 1, delay: index * 0.1 }}
-      whileHover={{ scale: 1.05, y: -4 }}
       className={`p-8 rounded-2xl bg-slate-900/40 backdrop-blur-xl border transition-all duration-500 cursor-pointer ${isExpanded
         ? 'border-[#9d4edd]/50 shadow-[0_20px_60px_rgba(157,78,221,0.2)]'
         : 'border-slate-700 hover:border-[#9d4edd]/50 hover:shadow-[0_20px_60px_rgba(157,78,221,0.2)]'

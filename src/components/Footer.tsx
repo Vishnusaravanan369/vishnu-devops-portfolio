@@ -32,6 +32,14 @@ export function Footer() {
         <p className="text-xs font-mono text-slate-500">
           $ exit 0 → <span className="text-[#00ff88]">Session ended successfully</span>
         </p>
+        <div className="mt-6 flex items-center justify-center gap-2 text-xs font-mono text-slate-500">
+          <span>Portfolio page views</span>
+          <img
+            src="https://visitor-badge.laobi.icu/badge?page_id=Vishnusaravanan369.vishnu-devops-portfolio&left_text=page%20views&left_color=%231e293b&right_color=%2300ff88"
+            alt="Total portfolio page views"
+            referrerPolicy="no-referrer"
+          />
+        </div>
       </div>
     </footer>
   );

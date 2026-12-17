@@ -128,6 +128,10 @@ The deployment configuration uses:
 - Publishing folder: `/docs`
 - Build tool: Vite
 
+The footer displays an aggregate page-view count using the external
+[Visitor Badge](https://visitor-badge.laobi.icu/) service. Each page load
+increments the total; it does not represent unique visitors.
+
 ### Website Update Workflow
 
 Whenever changes are made to the source code:
