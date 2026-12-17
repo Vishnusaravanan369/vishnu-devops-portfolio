@@ -49,6 +49,15 @@ export function Education() {
               <h3 className="text-2xl font-semibold text-[#00ff88] mb-2">
                 Bachelor of Engineering
               </h3>
+                <a
+                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View AWS ECS Gateway Foundations certificate"
+                  title="View certificate"
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300">
+                  <ExternalLink className="w-5 h-5" />
+                </a>
               <p className="text-lg text-slate-300 mb-1">Computer Science and Engineering</p>
               <p className="text-sm text-slate-400 mb-2">Annamalai University, Chidambaram</p>
               <p className="text-sm text-slate-400 mb-4">2020 - 2024</p>
@@ -69,6 +78,15 @@ export function Education() {
             <Award className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
             <div>
               <h3 className="text-2xl font-semibold text-[#00ff88] mb-2">DevOps and SQL</h3>
+                <a
+                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View AWS ECS Gateway Foundations certificate"
+                  title="View certificate"
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300">
+                  <ExternalLink className="w-5 h-5" />
+                </a>
               <p className="text-lg text-slate-300 mb-1">QSpiders, Bengaluru</p>
               <p className="text-sm text-slate-400 mb-4">AUG 2024 - MAR 2025</p>
               <div className="space-y-2">
@@ -102,8 +120,7 @@ export function Education() {
                   rel="noopener noreferrer"
                   aria-label="View AWS ECS Gateway Foundations certificate"
                   title="View certificate"
-                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
-                >
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300">
                   <ExternalLink className="w-5 h-5" />
                 </a>
               </div>
