@@ -142,9 +142,23 @@ function ProjectCard({ project, index, isVisible, isExpanded, onToggle }: Projec
       style={{ display: 'grid', gridTemplateRows: 'auto auto minmax(0, 1fr) auto' }}
       onClick={onToggle}
     >
-      <h3 className="text-xl font-semibold text-[#9d4edd] hover:text-[#c084fc] transition-colors mb-4">
-        {project.title}
-      </h3>
+      <div className="flex items-start justify-between gap-4 mb-4">
+        <h3 className="text-xl font-semibold text-[#9d4edd] hover:text-[#c084fc] transition-colors">
+          {project.title}
+        </h3>
+        {project.githubUrl && (
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`View ${project.title} on GitHub`}
+            onClick={(event) => event.stopPropagation()}
+            className="flex-shrink-0 p-2 rounded-lg bg-slate-800/50 border border-slate-700 hover:border-[#00ff88] hover:bg-slate-700/50 transition-all duration-300 group"
+          >
+            <Github className="w-4 h-4 text-slate-400 group-hover:text-[#00ff88] transition-colors" />
+          </a>
+        )}
+      </div>
 
       <p className="text-sm text-slate-300 leading-relaxed mb-6">{project.description}</p>
 
@@ -178,18 +192,6 @@ function ProjectCard({ project, index, isVisible, isExpanded, onToggle }: Projec
             {tech}
           </span>
         ))}
-        {project.githubUrl && (
-          <button
-            onClick={(e) => {
-              e.stopPropagation();
-              window.open(project.githubUrl, '_blank');
-            }}
-            className="ml-auto p-2 rounded-lg bg-slate-800/50 border border-slate-700 hover:border-[#00ff88] hover:bg-slate-700/50 transition-all duration-300 group"
-            title="View on GitHub"
-          >
-            <Github className="w-4 h-4 text-slate-400 group-hover:text-[#00ff88] transition-colors" />
-          </button>
-        )}
       </div>
     </motion.div>
   );
