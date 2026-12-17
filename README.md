@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://vishnusaravanan369.github.io/vishnu-devops-portfolio/">🌐 Live Portfolio</a> •
-  <a href="https://github.com/Vishnusaravanan369">GitHub Profile</a>
+  <a href="https://www.linkedin.com/in/vishnu-saravanan369/">Linkedin Profile</a>
 </p>
 
 ---

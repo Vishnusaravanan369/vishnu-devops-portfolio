@@ -51,7 +51,7 @@ export function Education() {
                   Bachelor of Engineering
                 </h3>
                 <a
-                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1E98I0s44JquJbgioB7q6JM_k-7ym4syD/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="View Bachelor of Engineering certificate"
@@ -83,7 +83,7 @@ export function Education() {
               <div className="flex items-start justify-between gap-3 mb-2">
                 <h3 className="text-2xl font-semibold text-[#00ff88]">DevOps and SQL</h3>
                 <a
-                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1-JZBxp96cER9aL5bnSCpng6sC_6c1Ran/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="View DevOps and SQL certificate"
