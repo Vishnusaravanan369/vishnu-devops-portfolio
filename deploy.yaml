@@ -1,0 +1,23 @@
+---
+- name: build and push project to github
+  hosts: localhost
+  connection: local
+  gather_facts: no
+
+  vars:
+    commit_msg: "Automated build and deploy"
+
+  tasks:
+    - name: Run npm build
+      ansible.builtin.command: npm run build
+
+    - name: Stage all changes
+      ansible.builtin.command: git add .
+
+    - name: commit changes to git
+      ansible.builtin.command: git commit -m "{{ commit_msg }}"
+      register: commit_result
+      failed_when: commit_result.rc != 0 and 'nothing to commit' not in commit_result.stdout
+
+    - name: Push to main branch
+      ansible.builtin.command: git push origin main
