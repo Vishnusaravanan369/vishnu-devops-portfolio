@@ -45,20 +45,22 @@ export function Education() {
         >
           <div className="flex gap-4">
             <GraduationCap className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
-            <div>
-              <h3 className="text-2xl font-semibold text-[#00ff88] mb-2 pr-8">
-                Bachelor of Engineering
-              </h3>
-              <a
-                href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View Bachelor of Engineering certificate"
-                title="View certificate"
-                className="absolute top-5 right-5 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
-              >
-                <ExternalLink className="w-5 h-5" />
-              </a>
+            <div className="w-full">
+              <div className="flex items-start justify-between gap-3 mb-2">
+                <h3 className="text-2xl font-semibold text-[#00ff88]">
+                  Bachelor of Engineering
+                </h3>
+                <a
+                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Bachelor of Engineering certificate"
+                  title="View certificate"
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
+                >
+                  <ExternalLink className="w-5 h-5" />
+                </a>
+              </div>
               <p className="text-lg text-slate-300 mb-1">Computer Science and Engineering</p>
               <p className="text-sm text-slate-400 mb-2">Annamalai University, Chidambaram</p>
               <p className="text-sm text-slate-400 mb-4">2020 - 2024</p>
@@ -77,18 +79,20 @@ export function Education() {
           className="relative p-8 rounded-2xl bg-slate-900/40 backdrop-blur-xl border border-slate-700 hover:border-[#00ff88]/50 transition-all duration-500">
           <div className="flex gap-4">
             <Award className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
-            <div>
-              <h3 className="text-2xl font-semibold text-[#00ff88] mb-2 pr-8">DevOps and SQL</h3>
-              <a
-                href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View DevOps and SQL certificate"
-                title="View certificate"
-                className="absolute top-5 right-5 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
-              >
-                <ExternalLink className="w-5 h-5" />
-              </a>
+            <div className="w-full">
+              <div className="flex items-start justify-between gap-3 mb-2">
+                <h3 className="text-2xl font-semibold text-[#00ff88]">DevOps and SQL</h3>
+                <a
+                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View DevOps and SQL certificate"
+                  title="View certificate"
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
+                >
+                  <ExternalLink className="w-5 h-5" />
+                </a>
+              </div>
               <p className="text-lg text-slate-300 mb-1">QSpiders, Bengaluru</p>
               <p className="text-sm text-slate-400 mb-4">AUG 2024 - MAR 2025</p>
               <div className="space-y-2">
@@ -113,18 +117,20 @@ export function Education() {
           className="relative p-8 rounded-2xl bg-slate-900/40 backdrop-blur-xl border border-slate-700 hover:border-[#00ff88]/50 transition-all duration-500">
           <div className="flex gap-4">
             <Award className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
-            <div>
-              <h3 className="text-2xl font-semibold text-[#00ff88] mb-2 pr-8">AWS ECS Gateway Foundations</h3>
-              <a
-                href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="View AWS ECS Gateway Foundations certificate"
-                title="View certificate"
-                className="absolute top-5 right-5 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
-              >
-                <ExternalLink className="w-5 h-5" />
-              </a>
+            <div className="w-full">
+              <div className="flex items-start justify-between gap-3 mb-2">
+                <h3 className="text-2xl font-semibold text-[#00ff88]">AWS ECS Gateway Foundations</h3>
+                <a
+                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View AWS ECS Gateway Foundations certificate"
+                  title="View certificate"
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
+                >
+                  <ExternalLink className="w-5 h-5" />
+                </a>
+              </div>
               <p className="text-lg text-slate-300 mb-1">AWS Training & Certification</p>
               <p className="text-sm text-slate-400 mb-4">November 28, 2026</p>
               <div className="space-y-2">
