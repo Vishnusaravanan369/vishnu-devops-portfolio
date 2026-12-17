@@ -139,6 +139,7 @@ function ProjectCard({ project, index, isVisible, isExpanded, onToggle }: Projec
         ? 'border-[#9d4edd]/50 shadow-[0_20px_60px_rgba(157,78,221,0.2)]'
         : 'border-slate-700 hover:border-[#9d4edd]/50 hover:shadow-[0_20px_60px_rgba(157,78,221,0.2)]'
         }`}
+      style={{ display: 'grid', gridTemplateRows: 'auto auto minmax(0, 1fr) auto' }}
       onClick={onToggle}
     >
       <h3 className="text-xl font-semibold text-[#9d4edd] hover:text-[#c084fc] transition-colors mb-4">
