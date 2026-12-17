@@ -1,6 +1,6 @@
 import { useRef, useEffect, useState } from 'react';
 import { motion } from 'motion/react';
-import { GraduationCap, Award } from 'lucide-react';
+import { GraduationCap, Award, ExternalLink } from 'lucide-react';
 
 export function Education() {
   const [isVisible, setIsVisible] = useState(false);
@@ -44,7 +44,7 @@ export function Education() {
           className="p-8 rounded-2xl bg-slate-900/40 backdrop-blur-xl border border-slate-700 hover:border-[#3b82f6]/50 transition-all duration-500"
         >
           <div className="flex gap-4">
-            <GraduationCap className="w-6 h-6 text-[#3b82f6] flex-shrink-0 mt-1" />
+            <GraduationCap className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
             <div>
               <h3 className="text-2xl font-semibold text-[#00ff88] mb-2">
                 Bachelor of Engineering
@@ -94,7 +94,19 @@ export function Education() {
           <div className="flex gap-4">
             <Award className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
             <div>
-              <h3 className="text-2xl font-semibold text-[#00ff88] mb-2">AWS ECS Gateway Foundations</h3>
+              <div className="flex items-start justify-between gap-3 mb-2">
+                <h3 className="text-2xl font-semibold text-[#00ff88]">AWS ECS Gateway Foundations</h3>
+                <a
+                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View AWS ECS Gateway Foundations certificate"
+                  title="View certificate"
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
+                >
+                  <ExternalLink className="w-5 h-5" />
+                </a>
+              </div>
               <p className="text-lg text-slate-300 mb-1">AWS Training & Certification</p>
               <p className="text-sm text-slate-400 mb-4">November 28, 2026</p>
               <div className="space-y-2">
