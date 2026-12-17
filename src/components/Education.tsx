@@ -88,7 +88,7 @@ export function Education() {
                   rel="noopener noreferrer"
                   aria-label="View DevOps and SQL certificate"
                   title="View certificate"
-                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
+                  className="flex-shrink-0 mt-1 text-slate-800 hover:text-[#00ff88] transition-colors duration-300"
                 >
                   <ExternalLink className="w-5 h-5" />
                 </a>
