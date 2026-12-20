@@ -109,7 +109,7 @@ export function Education() {
           </div>
         </motion.div>
 
-         {/* Certification Card */}
+        {/* Certification Card */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={isVisible ? { opacity: 1, y: 0 } : {}}
@@ -147,6 +147,43 @@ export function Education() {
           </div>
         </motion.div>
 
+ {/* Certification Card */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={isVisible ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 1, delay: 0.1 }}
+          className="relative p-8 rounded-2xl bg-slate-900/40 backdrop-blur-xl border border-slate-700 hover:border-[#00ff88]/50 transition-all duration-500">
+          <div className="flex gap-4">
+            <Award className="w-6 h-6 text-[#00ff88] flex-shrink-0 mt-1" />
+            <div className="w-full">
+              <div className="flex items-start justify-between gap-3 mb-2">
+                <h3 className="text-2xl font-semibold text-[#00ff88]">DevOps Internship</h3>
+                <a
+                  href="https://drive.google.com/file/d/1BLmT0qJQbinPR6b_Foi_2lFXb-yBjahG/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View DevOps Internship certificate"
+                  title="View certificate"
+                  className="flex-shrink-0 mt-1 text-slate-400 hover:text-[#00ff88] transition-colors duration-300"
+                >
+                  <ExternalLink className="w-5 h-5" />
+                </a>
+              </div>
+              <p className="text-lg text-slate-300 mb-1"> Internship Studio (iStudio)</p>
+              <p className="text-sm text-slate-400 mb-4">MAR 2025 - JUN 2025 </p>
+              <div className="space-y-2">
+                <div className="flex gap-2">
+                  <span className="text-[#00ff88]">▸</span>
+                  <p className="text-sm text-slate-400">Completed hands-on DevOps training and practical internship workflows covering containerization, server deployment, and automation.</p>
+                </div>
+                <div className="flex gap-2">
+                  <span className="text-[#00ff88]">▸</span>
+                  <p className="text-sm text-slate-400">Worked with tools like Docker, Jenkins, and Apache Tomcat to build and manage deployment pipelines.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
