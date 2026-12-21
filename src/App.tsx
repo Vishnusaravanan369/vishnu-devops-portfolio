@@ -6,6 +6,7 @@ import { Footer } from './components/Footer';
 import { AnimatedBackground } from './components/AnimatedBackground';
 import { ScrollProgress } from './components/ScrollProgress';
 import { Feedback } from './components/Feedback';
+import { CloudLearning } from './components/CloudLearning';
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
           <Hero />
           <Experience />
           <Projects />
+          <CloudLearning />
           <Education />
         </div>
         <Footer />
