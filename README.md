@@ -73,6 +73,24 @@ Some of the hands-on projects showcased in my portfolio:
 - Worked with containerd and Kubernetes networking.
 - Explored OpenSearch deployment and troubleshooting.
 
+## ☁️ AWS Cloud Learning & Hands-on Labs
+
+### AWS Cloud Quest – Cloud Practitioner
+
+**Amazon Web Services (AWS) | AWS Skill Builder**  
+**Status:** In progress
+
+Interactive AWS Cloud Quest challenges to develop practical knowledge of AWS cloud services,
+infrastructure, and cloud architecture concepts through hands-on learning activities.
+
+**Skills demonstrated**
+- AWS Cloud Fundamentals
+- Compute and Storage Services
+- Networking Fundamentals
+- High Availability and Fault Tolerance
+- Cloud Security and Shared Responsibility
+- AWS Architecture Fundamentals
+
 ## 🚀 Run Locally
 
 Follow these steps to run the project on your local machine.
