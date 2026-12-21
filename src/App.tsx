@@ -5,6 +5,7 @@ import { Education } from './components/Education';
 import { Footer } from './components/Footer';
 import { AnimatedBackground } from './components/AnimatedBackground';
 import { ScrollProgress } from './components/ScrollProgress';
+import { Feedback } from './components/Feedback';
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
         </div>
         <Footer />
       </main>
+      <Feedback />
     </div>
   );
 }

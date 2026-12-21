@@ -108,6 +108,21 @@ npm run dev
 
 Open the local URL displayed in your terminal.
 
+### Configure Feedback Submissions
+
+The feedback form sends submissions to Formspree. Create a form in your
+[Formspree account](https://formspree.io/), then copy its endpoint URL and add
+it to a root-level `.env.local` file:
+
+```env
+VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
+```
+
+Restart the development server after changing `.env.local`. For the live
+GitHub Pages site, set this variable before running `npm run build` and publish
+the updated `docs/` output. The endpoint is public in a static website; do not
+put private API keys in `VITE_` variables.
+
 ## 🏗️ Production Build
 
 To generate the production-ready website:
